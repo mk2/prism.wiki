@@ -14,7 +14,7 @@
 
 
 ## Common Request Parameters
-**All requests to prism have to contain following parameters.**
+**All requests to the prism api have to contain following parameters.**
 
 | Parameter | Description |
 | :-------: | :---------: |
