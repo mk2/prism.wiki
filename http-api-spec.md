@@ -1,17 +1,13 @@
 # Http API Specification
 
-
-## Request(Inbound)
+## Request (Inbound)
 
 | Method | Path | Request Content | Response |
 | :----: | :--: | :-------------: | :------: |
 | POST | `/` | application/json | no response |
 
-## Reqest Params
+## Common Request Parameters (All requests to prism have to contain following parameters.)
 
-| Parameter | Default | Description |
-| :-------: | :-----: | :---------: |
-| from_addr | (not required) | |
-| to_addr | (required) | Mail receiver |
-| subj | (required) | Mail subject |
-| body | (required) | Mail body |
+| Parameter | Description |
+| :-------: | :---------: |
+| user_id | Requesting User ID |
