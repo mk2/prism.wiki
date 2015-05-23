@@ -1,3 +1,3 @@
 # Prism
 
-- [Http Api Specification](http-api-spec)
+- [Http API Specification](http-api-spec)
