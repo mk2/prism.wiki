@@ -6,7 +6,8 @@
 | :----: | :--: | :-------------: | :------: |
 | POST | `/` | application/json | no response |
 
-## Common Request Parameters (All requests to prism have to contain following parameters.)
+## Common Request Parameters
+**All requests to prism have to contain following parameters.**
 
 | Parameter | Description |
 | :-------: | :---------: |
