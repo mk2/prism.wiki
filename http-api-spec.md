@@ -10,7 +10,7 @@
 | GET | `/articles/:id` | (none) | [Article Content Request Result](article-content-request-result) |
 | POST | `/articles` | [Article Content Params](article-content-params) | [Minimal Request Result](minimal-request-result) |
 | PUT  | `/articles/:id` | [Article Content Params](article-content-params) | [Minimal Request Result](minimal-request-result) |
-| DELETE | `/articles/:id` | [Article Content Params](article-content-params) | [Minimal Request Result](minimal-request-result) |
+| DELETE | `/articles/:id` | (none) | [Minimal Request Result](minimal-request-result) |
 
 
 ## Common Request Parameters
